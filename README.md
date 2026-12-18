@@ -2,6 +2,8 @@
 
 First, install VEROS by following these instructions: https://veros.readthedocs.io/en/latest/introduction/get-started.html
 
+/!\ VEROS has been recently updated to version 1.7.0, which changes the physics of the model. The benchmark was run on VEROS 1.6.2.
+
 You should now have a Conda environment (that may be named `veros`).
 Activate it with `conda activate veros`.
 You can now run any Python script importing the VEROS model.
